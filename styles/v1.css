@@ -1,0 +1,13 @@
+body {
+  background-color: rgb(196, 243, 246);
+  color: rgb(4, 1, 29);
+}
+
+p {
+  color: rgb(84, 4, 4);
+  background-color: cadetblue;
+  border: 1px solid blue;
+  border-radius: 10px;
+  box-shadow: 2px 4px gray;
+  padding: 7px;
+}
